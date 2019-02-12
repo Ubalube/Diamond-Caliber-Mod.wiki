@@ -1,4 +1,4 @@
-
+![](https://cdn.discordapp.com/attachments/469266910392090634/544756624502554624/icon.png)
 
 Welcome to the D-Caliber wiki!
 
