@@ -10,7 +10,7 @@ Ammunition: **9mm Clip**
 Possible Skins: **None**   
 ### Recoil Pattern
 Vertical Recoil: **1**  
-Horizontal Recoil (left) : **0** 
+Horizontal Recoil (left) : **0**  
 Horizontal Recoil (right) : **2**
 
 -----
@@ -28,5 +28,5 @@ Ammunition: **9mm Clip**
 Possible Skins: **None**   
 ### Recoil Pattern
 Vertical Recoil: **1**  
-Horizontal Recoil (left) : **0** 
+Horizontal Recoil (left) : **0**  
 Horizontal Recoil (right) : **2**
