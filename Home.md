@@ -4,4 +4,4 @@ Welcome to the D-Caliber wiki!
 
 Here is everything you need to know about diamond caliber!
 
-[Weapons](https://github.com/Ubalube/D-Caliber/wiki/_weapons)
+[Weapons](https://github.com/Ubalube/D-Caliber/wiki/weapons)
