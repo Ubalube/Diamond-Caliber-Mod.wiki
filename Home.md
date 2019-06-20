@@ -2,5 +2,5 @@
 
 Welcome to the D-Caliber wiki!
 
-**HUGE THANKS TO KEVIN LIANG FOR MODELING THE GUNS!**   
+**HUGE THANKS TO SAN ZANG FOR MODELING THE GUNS!**   
 Check out San Zang's original pack, [Quantum Online](https://www.planetminecraft.com/texture_pack/quantum-online-texture-pack-needs-colouring-3d-gun-pack-1-11/)
