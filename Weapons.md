@@ -1,0 +1,17 @@
+Here is the weapon wiki!
+
+Scar-H
+Glock 18
+L69A1
+STING PDW
+Thompson (Tommy Gun)
+HK416
+AKM
+CR4-C
+FNFAL
+Micro Uzi
+G36
+AKS-74U
+MP18
+AK-12
+Kriss Vector
