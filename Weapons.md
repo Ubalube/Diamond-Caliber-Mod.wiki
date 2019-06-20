@@ -1,6 +1,6 @@
 Here is the weapon wiki!
 
-Scar-H   
+[Scar-H](https://github.com/Ubalube/D-Caliber/wiki/Scar-H)   
 Glock 18   
 L69A1   
 STING PDW   
