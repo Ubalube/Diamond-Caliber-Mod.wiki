@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/401928722166448132/591101171599671308/vector.png) 
+![](https://cdn.discordapp.com/attachments/401928722166448132/591116664062607371/vector.png) 
 # KRISS VECTOR
 _A SMG designed in 2006 that uses an unconventional delayed blowback system combined to reduce recoil and muzzle climb._
 
