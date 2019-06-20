@@ -14,4 +14,4 @@ G36
 AKS-74U   
 MP18   
 AK-12   
-[Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/Kriss-Vector)   
+[Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/_weaponsKriss-Vector.extension)   
