@@ -13,5 +13,5 @@ Micro Uzi
 G36   
 AKS-74U   
 MP18   
-AK-12   
+[AK-12](https://github.com/Ubalube/D-Caliber/wiki/_AK-12)  
 [Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/_Kriss-Vector)   
