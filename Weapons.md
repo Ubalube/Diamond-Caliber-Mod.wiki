@@ -16,6 +16,7 @@ Here is the weapon wiki!
 [MP-18](https://github.com/Ubalube/D-Caliber/wiki/_MP-18)   
 [AK-12](https://github.com/Ubalube/D-Caliber/wiki/_AK-12)  
 [Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/_Kriss-Vector)
+[Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)
