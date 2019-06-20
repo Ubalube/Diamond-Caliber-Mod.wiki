@@ -10,7 +10,7 @@ Clipsize: **25**
 Ammunition: **.45 ACP Clip**  
 Possible Skins: **None**   
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **1** 
+Vertical Recoil: **2**  
+Horizontal Recoil (left) : **1**  
 Horizontal Recoil (right) : **3**
 
