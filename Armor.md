@@ -1,4 +1,4 @@
-The Diamond Caliber Armor
+The Diamond Caliber Armor (Note: Can NOT be crafted, only found in Weapon Crates
 
 [Combat Armor](https://github.com/Ubalube/D-Caliber/wiki/_Combat-Armor)   
 [Ranger Armor](https://github.com/Ubalube/D-Caliber/wiki/_Ranger-Armor)   
