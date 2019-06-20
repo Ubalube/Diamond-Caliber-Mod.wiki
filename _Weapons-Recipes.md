@@ -52,3 +52,6 @@ AK12
 ![](https://cdn.discordapp.com/attachments/401928722166448132/591175242517446666/l69a1recipe.PNG)   
 L69A1
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/591179380235960340/mp18reciipe.PNG)   
+MP18
+---
