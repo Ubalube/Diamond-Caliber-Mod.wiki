@@ -9,8 +9,8 @@ Clipsize: **35**
 Ammunition: **5.56x45mm Clip**  
 Possible Skins: **RED**   
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **1** 
+Vertical Recoil: **2**  
+Horizontal Recoil (left) : **1**  
 Horizontal Recoil (right) : **3**  
 
 -----
@@ -27,6 +27,6 @@ Clipsize: **35**
 Ammunition: **5.56x45mm Clip**  
 Possible Skins: **BLUE**   
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **1** 
+Vertical Recoil: **2**  
+Horizontal Recoil (left) : **1**  
 Horizontal Recoil (right) : **3**
