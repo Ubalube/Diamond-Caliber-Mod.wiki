@@ -10,6 +10,6 @@ Clipsize: **35**
 Ammunition: **7.62x39mm Clip**  
 Possible Skins: **None**   
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **4** 
+Vertical Recoil: **5**  
+Horizontal Recoil (left) : **4**  
 Horizontal Recoil (right) : **6**
