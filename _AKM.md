@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/401928722166448132/591101130885562368/fal.png) 
+![](https://cdn.discordapp.com/attachments/401928722166448132/591101195851005991/akm.png) 
 # AKM
 _A modernized variant of the AK-47, a gas-operated rifle with a rotating bolt._
 
