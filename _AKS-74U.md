@@ -11,5 +11,5 @@ Ammunition: **7.62x39mm Clip**
 Possible Skins: **None**   
 ### Recoil Pattern
 Vertical Recoil: **1**  
-Horizontal Recoil (left) : **0** 
+Horizontal Recoil (left) : **0**  
 Horizontal Recoil (right) : **2**
