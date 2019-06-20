@@ -1,5 +1,5 @@
-![](https://cdn.discordapp.com/attachments/401928722166448132/591101130885562368/fal.png) 
-# FN FAL
+![](https://cdn.discordapp.com/attachments/401928722166448132/591101123335684281/cr4.png) 
+# CR4-C
 _A gas-operated rifle with a high impact but semi-automatic fire._
 
 ## Weapon
