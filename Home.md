@@ -2,6 +2,5 @@
 
 Welcome to the D-Caliber wiki!
 
-Here is everything you need to know about diamond caliber!
-
-[Weapons](https://github.com/Ubalube/D-Caliber/wiki/weapons)
+**HUGE THANKS TO KEVIN LIANG FOR MODELING THE GUNS!**   
+Check out Kevin Liang's original pack, [Quantum Online](https://www.planetminecraft.com/texture_pack/quantum-online-texture-pack-needs-colouring-3d-gun-pack-1-11/)
