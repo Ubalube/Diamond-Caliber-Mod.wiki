@@ -10,6 +10,6 @@ Clipsize: **35**
 Ammunition: **5.56x45mm Clip**  
 Possible Skins: **ORANGE**   
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **0** 
-Horizontal Recoil (right) : **2**
+Vertical Recoil: **5**  
+Horizontal Recoil (left) : **4**  
+Horizontal Recoil (right) : **6**
