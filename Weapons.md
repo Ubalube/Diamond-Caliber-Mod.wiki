@@ -16,6 +16,7 @@ Here is the weapon wiki!
 [MP-18](https://github.com/Ubalube/D-Caliber/wiki/_MP-18)   
 [AK-12](https://github.com/Ubalube/D-Caliber/wiki/_AK-12)  
 [Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/_Kriss-Vector)   
+[M4A1](https://github.com/Ubalube/D-Caliber/wiki/_M4A1)   
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
 
 Special   
