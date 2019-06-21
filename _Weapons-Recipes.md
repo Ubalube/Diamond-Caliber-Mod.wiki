@@ -55,3 +55,6 @@ L69A1
 ![](https://cdn.discordapp.com/attachments/401928722166448132/591179380235960340/mp18reciipe.PNG)   
 MP18
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/591490015758909468/m4a1.PNG)   
+M4A1
+---
