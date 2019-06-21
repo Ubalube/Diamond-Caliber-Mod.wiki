@@ -8,7 +8,7 @@ Impact: **4.5**
 Range: **200**  
 Clipsize: **25**  
 Ammunition: **.45 ACP Clip**  
-Possible Skins: **None**   
+Possible Skins: **Green**   
 ### Recoil Pattern
 Vertical Recoil: **2**  
 Horizontal Recoil (left) : **1**  
