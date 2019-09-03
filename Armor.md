@@ -9,3 +9,7 @@ The Diamond Caliber Armor (Note: Can NOT be crafted, only found in Weapon Crates
 [Water Operator Armor](https://github.com/Ubalube/D-Caliber/wiki/_Water-Operator-Armor)    
 [Advanced Armor](https://github.com/Ubalube/D-Caliber/wiki/_Advanced-Armor)   
 [Night Vision Goggles](https://github.com/Ubalube/D-Caliber/wiki/_Night-Vision-Goggles)   
+[Hazmat Armor](https://github.com/Ubalube/D-Caliber/wiki/_Hazmat-Armor)   
+[Captain Armor](https://github.com/Ubalube/D-Caliber/wiki/_Captain-Armor)   
+[Marine Armor](https://github.com/Ubalube/D-Caliber/wiki/_Marine-Armor)   
+[Juggernaut Armor](https://github.com/Ubalube/D-Caliber/wiki/_Juggernaut-Armor)   
