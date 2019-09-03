@@ -58,3 +58,12 @@ MP18
 ![](https://cdn.discordapp.com/attachments/401928722166448132/591490015758909468/m4a1.PNG)   
 M4A1
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/618303818102472704/hk416c.PNG)   
+HK416C
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/618302017709932545/rpk.PNG)   
+RPK
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/618301998965719061/mk14.PNG)   
+MK14 EBR
+---
