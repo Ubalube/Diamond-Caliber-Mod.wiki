@@ -18,7 +18,7 @@ Here is the weapon wiki!
 [Kriss Vector](https://github.com/Ubalube/D-Caliber/wiki/_Kriss-Vector)   
 [M4A1](https://github.com/Ubalube/D-Caliber/wiki/_M4A1)   
 [HK416C](https://github.com/Ubalube/D-Caliber/wiki/_HK416C)   
-[MK14 EBR](https://github.com/Ubalube/D-Caliber/wiki/_M14_EBR)   
+[MK14 EBR](https://github.com/Ubalube/D-Caliber/wiki/_MK14_EBR)   
 [RPK](https://github.com/Ubalube/D-Caliber/wiki/_RPK)   
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
 
