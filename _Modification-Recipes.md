@@ -1,7 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/401928722166448132/618302117513396224/workshopstat.PNG)   
 Stat Track
 ---
-![](https://cdn.discordapp.com/attachments/401928722166448132/591178508861046814/45acpclip.PNG)   
+![](https://cdn.discordapp.com/attachments/401928722166448132/618302115328163880/increasedamage.PNG)   
 Upgraded Caliber
 ---
 ![](https://cdn.discordapp.com/attachments/401928722166448132/618302115915235358/workshoprecoil.PNG)   
