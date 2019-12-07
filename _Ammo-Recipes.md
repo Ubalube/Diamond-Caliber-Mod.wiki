@@ -16,3 +16,6 @@
 ![](https://cdn.discordapp.com/attachments/401928722166448132/591178517644050463/snipercliprecipe.PNG)   
 .338 Sniper Clip
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/652819650757001222/shotgunshell.PNG)   
+Shotgun Shells
+---
