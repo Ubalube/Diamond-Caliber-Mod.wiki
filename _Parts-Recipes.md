@@ -46,3 +46,5 @@ Compact Stock (Wood)
 ![](https://cdn.discordapp.com/attachments/401928722166448132/591181993660907520/uzistock.PNG)   
 UZI Stock
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/652819647522930701/shotguncaliber.PNG)   
+Shotgun Caliber
