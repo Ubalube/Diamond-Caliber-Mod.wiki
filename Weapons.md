@@ -24,4 +24,5 @@ Here is the weapon wiki!
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
 
 Special   
-[G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)
+[G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
+[Deployable Shield](https://github.com/Ubalube/D-Caliber/wiki/_Deployable Shield)
