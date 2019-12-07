@@ -25,4 +25,4 @@ Here is the weapon wiki!
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
-[Deployable Shield](https://github.com/Ubalube/D-Caliber/wiki/_Deployable Shield)
+[Deployable Shield](https://github.com/Ubalube/D-Caliber/wiki/_Deployable-Shield)
