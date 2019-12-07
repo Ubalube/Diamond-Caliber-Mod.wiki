@@ -10,7 +10,7 @@ Health: 10.0
 ## Drops
 Nothing   
 
-## Gameplay    
+## Gameplay
 When you right click a hostage, it will free them, upon freeing them, a chest will appear where they were with some cool loot in it!
 -----------
 
