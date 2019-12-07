@@ -6,3 +6,4 @@ All the Diamond Caliber Mobs!
 [Milita Soldier](https://github.com/Ubalube/D-Caliber/wiki/_Milita-Soldier)     
 [Goliath MkIV](https://github.com/Ubalube/D-Caliber/wiki/_Goliath-MkIV)     
 [Legion General](https://github.com/Ubalube/D-Caliber/wiki/_Legion-General)     
+[Hostage](https://github.com/Ubalube/D-Caliber/wiki/_Hostage)     
