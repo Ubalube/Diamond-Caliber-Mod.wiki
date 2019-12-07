@@ -67,3 +67,6 @@ RPK
 ![](https://cdn.discordapp.com/attachments/401928722166448132/618301998965719061/mk14.PNG)   
 MK14 EBR
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/652819646881202176/shotgun.PNG)   
+Tactical Shotgun
+---
