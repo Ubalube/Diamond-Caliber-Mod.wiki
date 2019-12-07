@@ -20,6 +20,7 @@ Here is the weapon wiki!
 [HK416C](https://github.com/Ubalube/D-Caliber/wiki/_HK416C)   
 [MK14 EBR](https://github.com/Ubalube/D-Caliber/wiki/_MK14_EBR)   
 [RPK](https://github.com/Ubalube/D-Caliber/wiki/_RPK)   
+[Tactical Shotgun](https://github.com/Ubalube/D-Caliber/wiki/_Tactical_Shotgun)   
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
 
 Special   
