@@ -8,6 +8,6 @@ Range: **200**
 Clipsize: **45**  
 Ammunition: **.45 ACP Magazine**  
 ### Recoil Pattern
-Vertical Recoil: **1**  
-Horizontal Recoil (left) : **0** 
-Horizontal Recoil (right) : **2**  
+Vertical Recoil: **2**  
+Horizontal Recoil (left) : **1**  
+Horizontal Recoil (right) : **3**  
