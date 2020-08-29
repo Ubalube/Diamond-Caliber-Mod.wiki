@@ -21,7 +21,8 @@ Here is the weapon wiki!
 [MK14 EBR](https://github.com/Ubalube/D-Caliber/wiki/_MK14_EBR)   
 [RPK](https://github.com/Ubalube/D-Caliber/wiki/_RPK)   
 [Tactical Shotgun](https://github.com/Ubalube/D-Caliber/wiki/_Tactical_Shotgun)   
-[Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)
+[Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)   
+[VHS-D](https://github.com/Ubalube/D-Caliber/wiki/_VHS-D)   
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
