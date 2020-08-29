@@ -70,3 +70,9 @@ MK14 EBR
 ![](https://cdn.discordapp.com/attachments/401928722166448132/652819646881202176/shotgun.PNG)   
 Tactical Shotgun
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/749125879443095562/unknown.png)   
+VHS-D
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/749125723029110891/unknown.png)   
+Simulation Savior
+---
