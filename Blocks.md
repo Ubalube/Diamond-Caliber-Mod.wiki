@@ -8,3 +8,4 @@ All Diamond Caliber Blocks!
 [Barbed Wire](https://github.com/Ubalube/D-Caliber/wiki/_Barbed-Wire)   
 [Node](https://github.com/Ubalube/D-Caliber/wiki/_Node)   
 [Sandbags](https://github.com/Ubalube/D-Caliber/wiki/_Sandbags)   
+[Deployable Shield](https://github.com/Ubalube/D-Caliber/wiki/_Deployable-Shield)   
