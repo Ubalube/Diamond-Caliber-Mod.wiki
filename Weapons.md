@@ -24,6 +24,7 @@ Here is the weapon wiki!
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)   
 [VHS-D](https://github.com/Ubalube/D-Caliber/wiki/_VHS-D)   
 [Simulation Savior](https://github.com/Ubalube/D-Caliber/wiki/_Simulation-Savior)   
+[MK18 CQB](https://github.com/Ubalube/D-Caliber/wiki/_MK18)   
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
