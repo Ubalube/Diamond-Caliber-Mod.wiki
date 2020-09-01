@@ -1,5 +1,5 @@
 # Glitcher
-_Glitchers are spawned by the Simulation Master. Upon being killed, there is a chance another one will spawn._
+_Glitchers are spawned by the [Simulation Keeper](https://github.com/Ubalube/D-Caliber/wiki/_Simulation-Keeper). Upon being killed, there is a chance another one will spawn._
 
 ## Equipment
 None    
