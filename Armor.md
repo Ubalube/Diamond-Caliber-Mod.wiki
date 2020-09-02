@@ -15,3 +15,4 @@ The Diamond Caliber Armor (Note: Can NOT be crafted, only found in Weapon Crates
 [Juggernaut Armor](https://github.com/Ubalube/D-Caliber/wiki/_Juggernaut-Armor)   
 [Panoramic Night Vision Goggles](https://github.com/Ubalube/D-Caliber/wiki/_Panoramic-Night-Vision-Goggles)   
 [Combat Helmet NVG Combo](https://github.com/Ubalube/D-Caliber/wiki/_Combat-Helmet-NVGs)   
+[Suit](https://github.com/Ubalube/D-Caliber/wiki/_Suit)   
