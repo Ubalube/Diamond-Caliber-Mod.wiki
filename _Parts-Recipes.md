@@ -52,3 +52,6 @@ Diamond Rifle Caliber
 ![](https://cdn.discordapp.com/attachments/401928722166448132/750499164626092132/unknown.png)   
 Diamond Pistol Caliber
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750499123458998343/unknown.png)   
+Simulation Core
+---
