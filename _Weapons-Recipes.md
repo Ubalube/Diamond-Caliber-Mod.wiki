@@ -67,12 +67,18 @@ RPK
 ![](https://cdn.discordapp.com/attachments/401928722166448132/618301998965719061/mk14.PNG)   
 MK14 EBR
 ---
-![](https://cdn.discordapp.com/attachments/401928722166448132/652819646881202176/shotgun.PNG)   
+![](https://cdn.discordapp.com/attachments/401928722166448132/750496924695789663/unknown.png)   
 Tactical Shotgun
 ---
-![](https://cdn.discordapp.com/attachments/401928722166448132/749125879443095562/unknown.png)   
+![](https://cdn.discordapp.com/attachments/401928722166448132/750498905866895420/unknown.png)   
 VHS-D
 ---
 ![](https://cdn.discordapp.com/attachments/401928722166448132/749125723029110891/unknown.png)   
 Simulation Savior
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750496556339298365/unknown.png)   
+Vector
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750498856105541762/unknown.png)   
+MK18
 ---
