@@ -82,3 +82,12 @@ Vector
 ![](https://cdn.discordapp.com/attachments/401928722166448132/750498856105541762/unknown.png)   
 MK18
 ---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750496278852403271/unknown.png)   
+Crowbar
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750496126217617519/unknown.png)   
+Combat Knife
+---
+![](https://cdn.discordapp.com/attachments/401928722166448132/750496062334042152/unknown.png)   
+Baseball Bat
+---
