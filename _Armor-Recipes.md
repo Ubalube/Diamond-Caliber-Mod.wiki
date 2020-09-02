@@ -28,3 +28,6 @@ Ghillie Armor
 ![](https://cdn.discordapp.com/attachments/401928722166448132/618301992888172547/marinepants.PNG)   
 Marine Armor 
 ---   
+![](https://cdn.discordapp.com/attachments/401928722166448132/750499069616717934/unknown.png)   
+Combat Helmet w/ NVGs 
+---   
