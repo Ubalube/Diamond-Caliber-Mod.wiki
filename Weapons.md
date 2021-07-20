@@ -23,7 +23,7 @@ Here is the weapon wiki!
 [Tactical Shotgun](https://github.com/Ubalube/D-Caliber/wiki/_Tactical_Shotgun)   
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)   
 [MK18 CQB](https://github.com/Ubalube/D-Caliber/wiki/_MK18)   
-[MK18 CQB](https://github.com/Ubalube/D-Caliber/wiki/_AK19)   
+[AK19](https://github.com/Ubalube/D-Caliber/wiki/_AK19)   
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
