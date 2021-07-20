@@ -18,3 +18,5 @@ The Diamond Caliber Armor (Note: Can NOT be crafted, only found in Weapon Crates
 [Suit](https://github.com/Ubalube/D-Caliber/wiki/_Suit)   
 [Operator Armor](https://github.com/Ubalube/D-Caliber/wiki/_Operator-Armor)   
 [Forest Operator Armor](https://github.com/Ubalube/D-Caliber/wiki/_Forest-Operator-Armor)   
+[Vest](https://github.com/Ubalube/D-Caliber/wiki/_Vest)   
+[Altyn](https://github.com/Ubalube/D-Caliber/wiki/_Altyn)   
