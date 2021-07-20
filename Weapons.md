@@ -22,9 +22,8 @@ Here is the weapon wiki!
 [RPK](https://github.com/Ubalube/D-Caliber/wiki/_RPK)   
 [Tactical Shotgun](https://github.com/Ubalube/D-Caliber/wiki/_Tactical_Shotgun)   
 [Impact Grenade](https://github.com/Ubalube/D-Caliber/wiki/_Impact-Grenade)   
-[VHS-D](https://github.com/Ubalube/D-Caliber/wiki/_VHS-D)   
-[Simulation Savior](https://github.com/Ubalube/D-Caliber/wiki/_Simulation-Savior)   
 [MK18 CQB](https://github.com/Ubalube/D-Caliber/wiki/_MK18)   
+[MK18 CQB](https://github.com/Ubalube/D-Caliber/wiki/_AK19)   
 
 Special   
 [G52 - Tactical Shield](https://github.com/Ubalube/D-Caliber/wiki/_G52-Tactical-Shield)   
