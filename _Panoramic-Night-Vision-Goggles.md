@@ -6,4 +6,4 @@ Helmet - 6 Armor
 What makes the Panoramic Night Vision Goggles different from the night vision goggles is there is no tint.
 
 ## In Game
-![](https://cdn.discordapp.com/attachments/401928722166448132/652820689581244426/2019-12-07_02.35.04.png)
+![](https://cdn.discordapp.com/attachments/401928722166448132/867131806507728916/2021-07-20_12.52.03.png)
